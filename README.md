@@ -1,3 +1,5 @@
+# THIS IS A FORK. ANY DONATION LINKS AND CONTENT BELOW IS WRITTEN BY THE MAIN REPO AND DOES NOT GO TO ME. THIS FORK WILL BE ARCHIVED AS SOON AS THE MAIN REPO IS UPDATED.
+
 # Video Boost AO (Always-On)
 
 [![Latest release](https://img.shields.io/github/v/release/AgusRomeroL/video-boost-ao)](https://github.com/AgusRomeroL/video-boost-ao/releases/latest)
